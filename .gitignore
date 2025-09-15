@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+temp/*
+!temp/.gitkeep
+/downloads/*
+!/downloads/.gitkeep

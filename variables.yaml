@@ -1,0 +1,47 @@
+# variables.yaml
+# ==================================================
+# Configuration file for Portfolio Analysis CLI.
+# 
+# This file contains key parameters used in portfolio calculations,
+# optimizations, and data downloads. Users should update the values
+# according to their own preferences or portfolio requirements.
+# ==================================================
+
+# --------------------------------------------------
+# Risk-free rate for performance metrics (Sharpe/Sortino)
+# Example: 0.03678 corresponds to 3.678% annual risk-free rate
+# --------------------------------------------------
+RISK_FREE_RATE: 0.03678
+
+# --------------------------------------------------
+# Trading days per year
+# Used for annualizing daily returns and volatility
+# --------------------------------------------------
+TRADING_DAYS_YEAR: 252
+
+# --------------------------------------------------
+# Portfolio constraints
+# - MINIMUM_WEIGHT: Minimum allowed allocation per asset
+# - MAXIMUM_WEIGHT: Maximum allowed allocation per asset
+# --------------------------------------------------
+MINIMUM_WEIGHT: 0.10
+MAXIMUM_WEIGHT: 0.40
+
+# --------------------------------------------------
+# Date range used to download data from Yahoo Finance
+# - START_DATE: First date of historical data to consider (YYYY-MM-DD)
+# - END_DATE: Last date of historical data to consider (YYYY-MM-DD)
+# --------------------------------------------------
+YF_START_DATE: '2023-09-13'
+YF_END_DATE: '2024-09-13'
+
+# --------------------------------------------------
+# Tickers for Yahoo Finance data download
+# Users can update the list with their desired assets
+# --------------------------------------------------
+YF_TICKERS:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - TSLA
+  - AMZN
